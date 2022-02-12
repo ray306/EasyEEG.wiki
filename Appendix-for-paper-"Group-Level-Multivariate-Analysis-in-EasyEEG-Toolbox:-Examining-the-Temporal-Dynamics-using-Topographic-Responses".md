@@ -1,5 +1,4 @@
-## I - Code Snippet
-
+## A. Code Snippet
 
 ### 1. Pre-processing script for MNE-Python.
 ```python
@@ -85,7 +84,7 @@ for idx,script in enumerate(scripts):
 ```
 
 ### An example for using an external classifier (Convolutional neural network).
-(A simple classifier model may fail to fit the real relationship between data points and their condition labels, and so fail to recognize some complicate differences between conditions. We provide an example of how to build an complex classifier, Convolutional neural network (CNN), by Tensorflow \citep{Abadi2016-rx} and Keras \citep{Chollet2015-nh}. CNN is a type of deep learning model. It accepts feature matrices (topographical images) rather than the feature vectors (amplitudes), so we define the feature transformation in function “reshape\_X” and pass the function as the value of parameter “reshape\_X\_method”. Then we define the model structure and the measurement of model performance in function “run\_model” and pass the function as the value of parameter “run\_model”. The model consists of two convolutional layers with ReLU-activation and max-pooling, a fully connected layer with ReLU-activation, and a fully connected layer with softmax-activation. The convolution layer can learn the interactions among sensors and robust to the EEG signal noise. Ideally the model should work better than Logistic Regression. However, we do not adjust parameters in this model for EEG data or apply few-shot technologies (learning from a small size of samples). Therefore, the results could be sub-optimal.
+(A simple classifier model may fail to fit the real relationship between data points and their condition labels, and so fail to recognize some complicate differences between conditions. We provide an example of how to build an complex classifier, Convolutional neural network (CNN), by  Tensorflow (Abadi et al., 2016) and Keras (Chollet & Others, 2015). CNN is a type of deep learning model. It accepts feature matrices (topographical images) rather than the feature vectors (amplitudes), so we define the feature transformation in function “reshape\_X” and pass the function as the value of parameter “reshape\_X\_method”. Then we define the model structure and the measurement of model performance in function “run\_model” and pass the function as the value of parameter “run\_model”. The model consists of two convolutional layers with ReLU-activation and max-pooling, a fully connected layer with ReLU-activation, and a fully connected layer with softmax-activation. The convolution layer can learn the interactions among sensors and robust to the EEG signal noise. Ideally the model should work better than Logistic Regression. However, we do not adjust parameters in this model for EEG data or apply few-shot technologies (learning from a small size of samples). Therefore, the results could be sub-optimal.
 
 ```python
 from EasyEEG.graph.figure_unit import get_topograph
@@ -147,7 +146,7 @@ result = e.classification(win_size='10ms',fold=15,
 ```
 
 ---
-## II - Output
+## B. Output
 
 ### 1
 
