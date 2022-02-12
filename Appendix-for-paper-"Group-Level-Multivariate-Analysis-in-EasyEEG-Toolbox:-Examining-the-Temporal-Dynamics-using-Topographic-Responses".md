@@ -149,7 +149,7 @@ result = e.classification(win_size='10ms',fold=15,
 ---
 ## II - Output
 
-- 1
+### 1
 
 > Name:  Topography
 > 
@@ -188,7 +188,7 @@ result = e.classification(win_size='10ms',fold=15,
 > AFz     0 S vs U         0.180809  0.200313 
 
 
-- 2
+### 2
 > Name:  significant_channels_count
 > 
 > **Samples in Data:
@@ -207,7 +207,7 @@ result = e.classification(win_size='10ms',fold=15,
 > [3 rows x 120 columns]
 
 
-- 3
+### 3
 > Name:  GFP
 > 
 > **Samples in Data:
@@ -285,7 +285,7 @@ result = e.classification(win_size='10ms',fold=15,
 > [1 rows x 30 columns]
 
 
-- 4
+### 4
 > Name:  TANOVA
 > 
 > **Samples in Data:
@@ -349,7 +349,7 @@ result = e.classification(win_size='10ms',fold=15,
 > [3 rows x 120 columns]
 
 
-- 5
+### 5
 > Name:  Pattern classification
 > 
 > **Samples in Data:
